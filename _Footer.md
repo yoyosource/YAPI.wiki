@@ -1,1 +1,1 @@
-Copyright (C) YoyoSource. All rights reserved. Licensed under the Apache 2.0 license. See [LICENSE.txt](https://github.com/yoyosource/YAPI/blob/master/LICENSE) in the project root for license information.
+_Copyright (C) YoyoSource. All rights reserved. Licensed under the Apache 2.0 license. See [LICENSE.txt](https://github.com/yoyosource/YAPI/blob/master/LICENSE) in the project root for license information._
